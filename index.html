@@ -70,11 +70,21 @@ function petalSurface(o) {
   return { pos, width, inner };
 }
 
+
 const C = {
-  crimson: [0.82, 0.07, 0.27], pink: [0.95, 0.33, 0.52], pale: [1.0, 0.86, 0.91], deep: [0.46, 0.01, 0.14],
-  nectar: [0.90, 0.82, 0.22], backPink: [0.80, 0.42, 0.55], backGreen: [0.66, 0.70, 0.34],
-  wiltY: [0.88, 0.76, 0.26], wiltP: [0.74, 0.40, 0.50], leafD: [0.10, 0.26, 0.08], leafL: [0.32, 0.52, 0.18],
+  crimson: [0.412, 0.125, 0.086],  // #692016
+  pink: [0.412, 0.125, 0.086],     // #692016
+  pale: [0.251, 0.075, 0.051],     // #40130D
+  deep: [0.251, 0.075, 0.051],     // #40130D
+  nectar: [0.412, 0.125, 0.086],
+  backPink: [0.412, 0.125, 0.086],
+  backGreen: [0.251, 0.075, 0.051],
+  wiltY: [0.412, 0.125, 0.086],
+  wiltP: [0.251, 0.075, 0.051],
+  leafD: [0.10, 0.26, 0.08],
+  leafL: [0.32, 0.52, 0.18],
 };
+
 
 function addPetal(fr, o, mode, nPts, nHair) {
   const S = petalSurface(o);
